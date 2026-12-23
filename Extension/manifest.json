@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Book Page Collector",
+  "version": "1.0.5",
+  "description": "Save visible book reader pages as numbered PNGs in automatic ZIP batches.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Book Page Collector",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "512": "icon.png"
+  }
+}

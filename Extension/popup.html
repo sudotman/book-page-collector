@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Page Collector</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icon.png" width="38" height="38" alt="">
+      <h1>Book Page Collector</h1>
+    </header>
+
+    <section class="progress" aria-label="Collection progress">
+      <div><strong id="captured">0</strong><span>Pages captured</span></div>
+      <div><strong id="archives">0</strong><span>ZIPs saved</span></div>
+      <progress id="batch" value="0" max="20" aria-label="Current ZIP batch"></progress>
+    </section>
+
+    <p id="status" role="status">Checking the active tab…</p>
+    <form id="settings">
+      <fieldset id="options" disabled>
+        <label>Start numbering at <input name="start" type="number" min="1" max="999999" value="1" required></label>
+        <label>Pages per ZIP <input name="batchSize" type="number" min="1" max="100" value="20" required></label>
+        <label>Reader layout
+          <select name="pagesPerSpread">
+            <option value="2">Two pages</option>
+            <option value="1">One page</option>
+          </select>
+        </label>
+        <label>Page order
+          <select name="order">
+            <option value="ltr">Left to right</option>
+            <option value="rtl">Right to left</option>
+          </select>
+        </label>
+      </fieldset>
+      <button id="start" disabled>Start collecting</button>
+    </form>
+    <button id="stop" type="button" hidden>Stop and save</button>
+    <button id="retry" type="button" hidden>Retry saving ZIP</button>
+
+    <footer>
+      <p>Downloads <span aria-hidden="true">›</span> Book Page Collector</p>
+      <p id="folder" class="filename" hidden></p>
+      <p id="latest" class="filename" hidden></p>
+    </footer>
+  </main>
+</body>
+</html>

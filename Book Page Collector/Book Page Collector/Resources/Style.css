@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+body {
+    display: grid;
+    min-height: 100vh;
+    align-content: center;
+    justify-items: center;
+    gap: 12px;
+    margin: 0 24px;
+    font: -apple-system-short-body;
+    text-align: center;
+}
+h1 { margin: 0; font: 600 27px Georgia, serif; }
+p { max-width: 36ch; margin: 0; }
+button { margin-top: 4px; font-size: 1em; }
